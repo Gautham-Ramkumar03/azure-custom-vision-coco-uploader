@@ -1,0 +1,31 @@
+# Secrets — never commit
+config.ini
+
+# Datasets
+*.jpg
+*.jpeg
+*.png
+datasets/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

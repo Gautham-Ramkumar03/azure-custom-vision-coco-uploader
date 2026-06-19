@@ -1,0 +1,4 @@
+# Runtime dependencies for the COCO -> Azure Custom Vision uploader.
+azure-cognitiveservices-vision-customvision
+msrest
+tqdm
